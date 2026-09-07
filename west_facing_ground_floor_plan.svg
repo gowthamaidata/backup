@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1000" height="640" viewBox="0 0 1000 640" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <!-- ============================================================
+       WEST-FACING RESIDENTIAL HOUSE - GROUND FLOOR PLAN (SCHEMATIC)
+       Scale: 1 ft = 10 px | Plot 30'x60' | Footprint approx 26'x42'
+       Coordinate convention: North = top of sheet, West(front) = left
+       ============================================================ -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#222"/>
+    </marker>
+    <marker id="arrowN" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <!-- BACKGROUND -->
+  <rect x="0" y="0" width="1000" height="640" fill="#ffffff"/>
+
+  <!-- ================= OPEN / SETBACK AREAS (very light green) ================= -->
+  <rect x="90" y="100" width="600" height="300" fill="#eef7ee" stroke="none"/>
+
+  <!-- Front (west) setback 18'-0" full strip -->
+  <rect x="90" y="100" width="180" height="300" fill="#e7f4e7" stroke="#8fbf8f" stroke-width="1" stroke-dasharray="4 3"/>
+  <!-- South(left) side setback 3'-0" strip along whole depth -->
+  <rect x="270" y="370" width="420" height="30" fill="#e7f4e7" stroke="#8fbf8f" stroke-width="1" stroke-dasharray="4 3"/>
+  <!-- North(right) side setback 1'-0" residual strip -->
+  <rect x="270" y="100" width="420" height="10" fill="#e7f4e7" stroke="#8fbf8f" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <!-- Car Parking bay 10'x18' (light gray) within front setback, north portion -->
+  <rect x="90" y="110" width="180" height="100" fill="#e9e9e9" stroke="#999" stroke-width="1.2" stroke-dasharray="6 3"/>
+  <text x="180" y="150" text-anchor="middle" font-size="11" fill="#444">COVERED CAR PARKING</text>
+  <text x="180" y="163" text-anchor="middle" font-size="10" fill="#444">SHED (ROOF OUTLINE)</text>
+  <text x="180" y="178" text-anchor="middle" font-size="10" font-weight="bold" fill="#333">10'-0" x 18'-0"</text>
+  <!-- car shed roof outline dashed -->
+  <rect x="95" y="115" width="170" height="90" fill="none" stroke="#777" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <!-- simple car icon -->
+  <rect x="150" y="182" width="60" height="20" rx="5" fill="none" stroke="#666" stroke-width="1.2"/>
+  <circle cx="160" cy="203" r="3" fill="none" stroke="#666"/>
+  <circle cx="200" cy="203" r="3" fill="none" stroke="#666"/>
+
+  <!-- External staircase zone within front-left setback -->
+  <g>
+    <rect x="110" y="290" width="75" height="80" fill="#f3ecff" stroke="#8a7bbf" stroke-width="1.2"/>
+    <!-- landing 4x6 -->
+    <rect x="110" y="290" width="40" height="60" fill="#efe6ff" stroke="#8a7bbf" stroke-width="1"/>
+    <text x="130" y="315" text-anchor="middle" font-size="8" fill="#5b4a8a">LANDING</text>
+    <text x="130" y="326" text-anchor="middle" font-size="8" fill="#5b4a8a">4'-0"x6'-0"</text>
+    <!-- flight of steps 3'6" wide -->
+    <g stroke="#5b4a8a" stroke-width="0.8">
+      <line x1="150" y1="292" x2="185" y2="292"/>
+      <line x1="150" y1="299" x2="185" y2="299"/>
+      <line x1="150" y1="306" x2="185" y2="306"/>
+      <line x1="150" y1="313" x2="185" y2="313"/>
+      <line x1="150" y1="320" x2="185" y2="320"/>
+      <line x1="150" y1="327" x2="185" y2="327"/>
+      <line x1="150" y1="334" x2="185" y2="334"/>
+      <line x1="150" y1="341" x2="185" y2="341"/>
+      <line x1="150" y1="348" x2="185" y2="348"/>
+    </g>
+    <line x1="152" y1="345" x2="152" y2="298" stroke="#333" stroke-width="1.4" marker-end="url(#arrow)"/>
+    <text x="167" y="360" text-anchor="middle" font-size="7.5" fill="#5b4a8a">UP</text>
+    <!-- stair entry door from outside -->
+    <rect x="108" y="345" width="4" height="20" fill="#5b4a8a"/>
+    <path d="M112,345 A20,20 0 0,1 132,365" fill="none" stroke="#999" stroke-width="0.7"/>
+    <text x="147" y="378" text-anchor="middle" font-size="8" fill="#333">STAIR WIDTH 3'-6"</text>
+  </g>
+  <text x="147" y="284" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#5b4a8a">EXTERNAL STAIRCASE</text>
+  <text x="147" y="264" text-anchor="middle" font-size="9" font-weight="bold" fill="#5b4a8a">- FIRST FLOOR ACCESS -</text>
+  <text x="147" y="274" text-anchor="middle" font-size="8" fill="#5b4a8a">(INDEPENDENT ENTRY)</text>
+
+  <!-- ================= BUILDING FOOTPRINT (walls) ================= -->
+  <!-- Exterior wall outline 26' x 42' footprint, wall thickness 9" (7.5px) -->
+  <g>
+    <!-- Room fills first (subtle colors) -->
+    <!-- Living Hall (warm neutral) -->
+    <rect x="270" y="110" width="150" height="130" fill="#fbf7ee"/>
+    <!-- Bedroom 1 (beige/peach) -->
+    <rect x="270" y="250" width="120" height="100" fill="#fbe9dc"/>
+    <!-- Common toilet (light blue) -->
+    <rect x="390" y="300" width="50" height="70" fill="#e7f3fb"/>
+    <!-- Master Bedroom (beige/peach) -->
+    <rect x="550" y="110" width="140" height="120" fill="#fbe9dc"/>
+    <!-- Master Att. Toilet (light blue) -->
+    <rect x="550" y="230" width="50" height="80" fill="#e7f3fb"/>
+    <!-- Kitchen (light yellow/orange) -->
+    <rect x="580" y="270" width="110" height="100" fill="#fdf3d8"/>
+    <!-- Utility (light gray) -->
+    <rect x="530" y="290" width="50" height="80" fill="#ececec"/>
+    <!-- Central passage (white / neutral) -->
+    <rect x="420" y="110" width="130" height="260" fill="#ffffff"/>
+
+    <!-- EXTERIOR WALL (outline stroke) -->
+    <rect x="270" y="110" width="420" height="260" fill="none" stroke="#1a1a1a" stroke-width="7.5"/>
+
+    <!-- INTERIOR PARTITION WALLS (4.5" ~ 3.75px) -->
+    <!-- Living Hall / Bedroom1 horizontal split wall -->
+    <line x1="270" y1="240" x2="390" y2="240" stroke="#1a1a1a" stroke-width="3.75"/>
+    <!-- Living Hall / passage vertical wall -->
+    <line x1="420" y1="110" x2="420" y2="240" stroke="#1a1a1a" stroke-width="3.75"/>
+    <!-- Bedroom1 / passage+toilet vertical wall -->
+    <line x1="390" y1="240" x2="390" y2="370" stroke="#1a1a1a" stroke-width="3.75"/>
+    <!-- Common toilet walls -->
+    <line x1="390" y1="300" x2="440" y2="300" stroke="#1a1a1a" stroke-width="3.75"/>
+    <line x1="440" y1="300" x2="440" y2="370" stroke="#1a1a1a" stroke-width="3.75"/>
+    <!-- passage / master bedroom+toilet vertical wall -->
+    <line x1="550" y1="110" x2="550" y2="370" stroke="#1a1a1a" stroke-width="3.75"/>
+    <!-- Master bedroom / master toilet horizontal wall -->
+    <line x1="550" y1="230" x2="600" y2="230" stroke="#1a1a1a" stroke-width="3.75"/>
+    <line x1="600" y1="110" x2="600" y2="230" stroke="#1a1a1a" stroke-width="3.75"/>
+    <!-- passage / kitchen+utility horizontal wall -->
+    <line x1="420" y1="270" x2="690" y2="270" stroke="#1a1a1a" stroke-width="3.75"/>
+    <!-- Utility / Kitchen vertical wall -->
+    <line x1="580" y1="270" x2="580" y2="370" stroke="#1a1a1a" stroke-width="3.75"/>
+    <!-- Master toilet / utility separation (approx) -->
+    <line x1="550" y1="310" x2="600" y2="310" stroke="#1a1a1a" stroke-width="2.6" opacity="0.0"/>
+
+    <!-- Re-outline exterior on top for crisp corners -->
+    <rect x="270" y="110" width="420" height="260" fill="none" stroke="#1a1a1a" stroke-width="7.5"/>
+  </g>
+
+  <!-- ============ DOORS (openings + swing arcs) ============ -->
+  <!-- Main entrance 4'-0" wide, west wall into Living Hall -->
+  <rect x="266" y="150" width="8" height="40" fill="#ffffff"/>
+  <path d="M270,150 A40,40 0 0,1 310,190" fill="none" stroke="#555" stroke-width="1"/>
+  <line x1="270" y1="150" x2="310" y2="190" stroke="#555" stroke-width="0.8" stroke-dasharray="2 2"/>
+  <text x="230" y="145" font-size="8" fill="#333">MAIN ENTRY 4'-0"</text>
+
+  <!-- Bedroom1 door 3'-0" from passage -->
+  <rect x="386" y="260" width="8" height="30" fill="#ffffff"/>
+  <path d="M390,260 A30,30 0 0,1 420,290" fill="none" stroke="#555" stroke-width="1"/>
+  <line x1="390" y1="260" x2="420" y2="290" stroke="#555" stroke-width="0.8" stroke-dasharray="2 2"/>
+
+  <!-- Common toilet door 2'-6" from passage (not facing living hall) -->
+  <rect x="410" y="366" width="26" height="8" fill="#ffffff"/>
+  <path d="M410,370 A25,25 0 0,0 435,345" fill="none" stroke="#555" stroke-width="1"/>
+  <line x1="410" y1="370" x2="435" y2="345" stroke="#555" stroke-width="0.8" stroke-dasharray="2 2"/>
+
+  <!-- Living Hall / passage door 3'-0" -->
+  <rect x="416" y="130" width="8" height="30" fill="#ffffff"/>
+  <path d="M420,160 A30,30 0 0,0 450,130" fill="none" stroke="#555" stroke-width="1"/>
+  <line x1="420" y1="160" x2="450" y2="130" stroke="#555" stroke-width="0.8" stroke-dasharray="2 2"/>
+
+  <!-- Master Bedroom door 3'-0" from passage -->
+  <rect x="546" y="160" width="8" height="30" fill="#ffffff"/>
+  <path d="M550,160 A30,30 0 0,1 580,190" fill="none" stroke="#555" stroke-width="1"/>
+  <line x1="550" y1="160" x2="580" y2="190" stroke="#555" stroke-width="0.8" stroke-dasharray="2 2"/>
+
+  <!-- Master Att. Toilet door 2'-6" -->
+  <rect x="546" y="245" width="8" height="25" fill="#ffffff"/>
+  <path d="M550,245 A25,25 0 0,1 575,270" fill="none" stroke="#555" stroke-width="1"/>
+  <line x1="550" y1="245" x2="575" y2="270" stroke="#555" stroke-width="0.8" stroke-dasharray="2 2"/>
+
+  <!-- Kitchen door 3'-0" from passage -->
+  <rect x="576" y="300" width="8" height="30" fill="#ffffff"/>
+  <path d="M580,300 A30,30 0 0,1 610,330" fill="none" stroke="#555" stroke-width="1"/>
+  <line x1="580" y1="300" x2="610" y2="330" stroke="#555" stroke-width="0.8" stroke-dasharray="2 2"/>
+
+  <!-- Utility opening 3'-0" from kitchen (no swing, open counter pass) -->
+  <rect x="576" y="330" width="8" height="30" fill="#ffffff" stroke="#bbb" stroke-width="0.5" stroke-dasharray="1 2"/>
+
+  <!-- ============ WINDOWS (external wall double-tick symbol) ============ -->
+  <!-- Living Hall - west wall large window 5x4 + north wall window -->
+  <g stroke="#1a1a1a" stroke-width="1.4">
+    <line x1="270" y1="200" x2="270" y2="240" stroke-width="7.5" stroke="#fff"/>
+    <line x1="270" y1="200" x2="270" y2="240"/>
+    <line x1="273" y1="200" x2="273" y2="240"/>
+    <line x1="267" y1="200" x2="267" y2="240"/>
+  </g>
+  <g stroke="#1a1a1a" stroke-width="1.4">
+    <line x1="320" y1="110" x2="360" y2="110" stroke-width="7.5" stroke="#fff"/>
+    <line x1="320" y1="110" x2="360" y2="110"/>
+    <line x1="320" y1="113" x2="360" y2="113"/>
+    <line x1="320" y1="107" x2="360" y2="107"/>
+  </g>
+  <text x="345" y="130" text-anchor="middle" font-size="7" fill="#555">W: 5'-0"x4'-0"</text>
+
+  <!-- Bedroom1 window - west wall 4x4 -->
+  <g stroke="#1a1a1a" stroke-width="1.4">
+    <line x1="270" y1="290" x2="270" y2="330" stroke-width="7.5" stroke="#fff"/>
+    <line x1="270" y1="290" x2="270" y2="330"/>
+    <line x1="273" y1="290" x2="273" y2="330"/>
+    <line x1="267" y1="290" x2="267" y2="330"/>
+  </g>
+  <text x="252" y="315" text-anchor="middle" font-size="7" fill="#555" transform="rotate(-90,252,315)">W: 4'x4'</text>
+
+  <!-- Common toilet window - south wall 2x2 vent -->
+  <g stroke="#1a1a1a" stroke-width="1.4">
+    <line x1="405" y1="370" x2="425" y2="370" stroke-width="7.5" stroke="#fff"/>
+    <line x1="405" y1="370" x2="425" y2="370"/>
+    <line x1="405" y1="367" x2="425" y2="367"/>
+    <line x1="405" y1="373" x2="425" y2="373"/>
+  </g>
+
+  <!-- Master Bedroom window - north + east wall -->
+  <g stroke="#1a1a1a" stroke-width="1.4">
+    <line x1="600" y1="110" x2="650" y2="110" stroke-width="7.5" stroke="#fff"/>
+    <line x1="600" y1="110" x2="650" y2="110"/>
+    <line x1="600" y1="113" x2="650" y2="113"/>
+    <line x1="600" y1="107" x2="650" y2="107"/>
+  </g>
+  <g stroke="#1a1a1a" stroke-width="1.4">
+    <line x1="690" y1="140" x2="690" y2="180" stroke-width="7.5" stroke="#fff"/>
+    <line x1="690" y1="140" x2="690" y2="180"/>
+    <line x1="687" y1="140" x2="687" y2="180"/>
+    <line x1="693" y1="140" x2="693" y2="180"/>
+  </g>
+  <text x="625" y="130" text-anchor="middle" font-size="7" fill="#555">W: 4'x4'</text>
+
+  <!-- Master toilet vent window - east wall 2x2 -->
+  <g stroke="#1a1a1a" stroke-width="1.4">
+    <line x1="600" y1="255" x2="600" y2="275" stroke-width="7.5" stroke="#fff"/>
+    <line x1="600" y1="255" x2="600" y2="275"/>
+    <line x1="597" y1="255" x2="597" y2="275"/>
+    <line x1="603" y1="255" x2="603" y2="275"/>
+  </g>
+
+  <!-- Kitchen window - east wall 4x3 -->
+  <g stroke="#1a1a1a" stroke-width="1.4">
+    <line x1="690" y1="300" x2="690" y2="340" stroke-width="7.5" stroke="#fff"/>
+    <line x1="690" y1="300" x2="690" y2="340"/>
+    <line x1="687" y1="300" x2="687" y2="340"/>
+    <line x1="693" y1="300" x2="693" y2="340"/>
+  </g>
+  <text x="705" y="322" text-anchor="middle" font-size="7" fill="#555" transform="rotate(90,705,322)">W: 4'x3'</text>
+
+  <!-- Utility window - south wall 3x3 -->
+  <g stroke="#1a1a1a" stroke-width="1.4">
+    <line x1="540" y1="370" x2="570" y2="370" stroke-width="7.5" stroke="#fff"/>
+    <line x1="540" y1="370" x2="570" y2="370"/>
+    <line x1="540" y1="367" x2="570" y2="367"/>
+    <line x1="540" y1="373" x2="570" y2="373"/>
+  </g>
+
+  <!-- ============ KITCHEN FIXTURES ============ -->
+  <g stroke="#8a6d1a" stroke-width="1" fill="#fff9e6">
+    <!-- L-shaped counter -->
+    <rect x="584" y="274" width="18" height="92" />
+    <rect x="584" y="274" width="102" height="18" />
+    <text x="635" y="286" text-anchor="middle" font-size="7" fill="#5c4a10">COOKING / COUNTER (L-SHAPE)</text>
+    <rect x="588" y="330" width="10" height="10" fill="#dbe9f2"/>
+    <text x="606" y="338" font-size="6.5" fill="#5c4a10">SINK</text>
+    <rect x="655" y="278" width="24" height="14" fill="#eee"/>
+    <text x="667" y="290" text-anchor="middle" font-size="6.5" fill="#5c4a10">FRIDGE</text>
+  </g>
+  <text x="635" y="360" text-anchor="middle" font-size="10" font-weight="bold" fill="#7a5c00">KITCHEN</text>
+  <text x="635" y="372" text-anchor="middle" font-size="8" fill="#7a5c00">10'-0" x 11'-0"</text>
+
+  <!-- Utility fixtures -->
+  <g stroke="#777" stroke-width="1" fill="#f2f2f2">
+    <rect x="536" y="336" width="20" height="16"/>
+    <text x="546" y="346" text-anchor="middle" font-size="5.5" fill="#555">W.M.</text>
+    <rect x="536" y="356" width="20" height="10" fill="#dbe9f2"/>
+  </g>
+  <text x="555" y="304" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#555">UTILITY /</text>
+  <text x="555" y="315" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#555">WASH</text>
+  <text x="555" y="326" text-anchor="middle" font-size="7.5" fill="#555">5'-0"x8'-0"</text>
+
+  <!-- ============ TOILET FIXTURES (Common) ============ -->
+  <g stroke="#2f6fa3" stroke-width="1" fill="#fff">
+    <ellipse cx="400" cy="308" rx="6" ry="8"/>
+    <rect x="410" y="304" width="10" height="8"/>
+  </g>
+  <text x="415" y="360" text-anchor="middle" font-size="7" fill="#2f6fa3">SHOWER</text>
+  <rect x="405" y="345" width="30" height="20" fill="none" stroke="#2f6fa3" stroke-width="0.8" stroke-dasharray="2 2"/>
+  <text x="415" y="295" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#2f6fa3">COMMON</text>
+  <text x="415" y="330" text-anchor="middle" font-size="7" fill="#2f6fa3">5'-0"x7'-0"</text>
+  <text x="415" y="337" font-size="6" fill="#2f6fa3" text-anchor="middle">TOILET</text>
+
+  <!-- ============ TOILET FIXTURES (Master Attached) ============ -->
+  <g stroke="#2f6fa3" stroke-width="1" fill="#fff">
+    <ellipse cx="560" cy="240" rx="6" ry="8"/>
+    <rect x="570" y="236" width="10" height="8"/>
+  </g>
+  <rect x="565" y="290" width="30" height="16" fill="none" stroke="#2f6fa3" stroke-width="0.8" stroke-dasharray="2 2"/>
+  <text x="580" y="300" text-anchor="middle" font-size="6.5" fill="#2f6fa3">SHOWER</text>
+  <text x="575" y="256" text-anchor="middle" font-size="7" font-weight="bold" fill="#2f6fa3">ATT.</text>
+  <text x="575" y="264" text-anchor="middle" font-size="7" font-weight="bold" fill="#2f6fa3">TOILET</text>
+  <text x="575" y="278" text-anchor="middle" font-size="6.5" fill="#2f6fa3">5'-0"x8'-0"</text>
+
+  <!-- ============ FURNITURE REFERENCE (light lines only) ============ -->
+  <!-- Living hall seating ref -->
+  <g stroke="#b9ab8a" stroke-width="0.8" fill="none">
+    <rect x="285" y="140" width="70" height="20"/>
+    <rect x="285" y="200" width="30" height="20"/>
+  </g>
+  <!-- Bedroom1 bed + wardrobe niche ref -->
+  <g stroke="#c99a72" stroke-width="0.8" fill="none">
+    <rect x="280" y="300" width="55" height="35"/>
+    <rect x="270" y="255" width="12" height="30"/>
+  </g>
+  <text x="285" y="349" font-size="6.5" fill="#a67a4d">WARDROBE NICHE</text>
+  <!-- Master bedroom bed + wardrobe ref -->
+  <g stroke="#c99a72" stroke-width="0.8" fill="none">
+    <rect x="590" y="150" width="70" height="55"/>
+    <rect x="555" y="115" width="12" height="35"/>
+  </g>
+
+  <!-- ============ ROOM LABELS ============ -->
+  <text x="345" y="165" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#7a5a1a">LIVING HALL</text>
+  <text x="345" y="180" text-anchor="middle" font-size="9" fill="#7a5a1a">13'-0" x 15'-0"</text>
+
+  <text x="330" y="288" text-anchor="middle" font-size="12" font-weight="bold" fill="#a05a1a">BEDROOM 1</text>
+  <text x="330" y="303" text-anchor="middle" font-size="9" fill="#a05a1a">10'-0" x 12'-0"</text>
+
+  <text x="620" y="160" text-anchor="middle" font-size="12" font-weight="bold" fill="#a05a1a">MASTER BEDROOM</text>
+  <text x="620" y="175" text-anchor="middle" font-size="9" fill="#a05a1a">12'-0" x 14'-0"</text>
+
+  <text x="485" y="200" text-anchor="middle" font-size="8.5" fill="#666">INTERNAL PASSAGE</text>
+  <text x="485" y="212" text-anchor="middle" font-size="8" fill="#666">(4'-0" MIN. CLEAR)</text>
+  <g>
+    <line x1="450" y1="150" x2="450" y2="340" stroke="#999" stroke-width="1" marker-end="url(#arrow)"/>
+    <line x1="450" y1="340" x2="530" y2="340" stroke="#999" stroke-width="1" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- ============ EXTERIOR DIMENSION LINES ============ -->
+  <g font-size="9.5" fill="#111" stroke="#111">
+    <!-- Overall plot width (left side, vertical) -->
+    <line x1="40" y1="100" x2="40" y2="400" stroke-width="0.7" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <line x1="30" y1="100" x2="50" y2="100" stroke-width="0.7"/>
+    <line x1="30" y1="400" x2="50" y2="400" stroke-width="0.7"/>
+    <text x="25" y="250" text-anchor="middle" transform="rotate(-90,25,250)" font-weight="bold">PLOT WIDTH 30'-0"</text>
+
+    <!-- Overall plot depth (top, horizontal) -->
+    <line x1="90" y1="60" x2="690" y2="60" stroke-width="0.7" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <line x1="90" y1="52" x2="90" y2="68" stroke-width="0.7"/>
+    <line x1="690" y1="52" x2="690" y2="68" stroke-width="0.7"/>
+    <text x="390" y="50" text-anchor="middle" font-weight="bold">PLOT DEPTH (W-E) 60'-0"</text>
+
+    <!-- Front setback dim -->
+    <line x1="90" y1="80" x2="270" y2="80" stroke-width="0.7" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <line x1="90" y1="74" x2="90" y2="86" stroke-width="0.7"/>
+    <line x1="270" y1="74" x2="270" y2="86" stroke-width="0.7"/>
+    <text x="180" y="76" text-anchor="middle" font-size="9">FRONT (WEST) SETBACK 18'-0"</text>
+
+    <!-- Building depth dim -->
+    <line x1="270" y1="90" x2="690" y2="90" stroke-width="0.7" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <text x="480" y="88" text-anchor="middle" font-size="9">BUILDING FOOTPRINT DEPTH 42'-0"</text>
+
+    <!-- Left side setback (bottom, horizontal small) -->
+    <line x1="270" y1="415" x2="690" y2="415" stroke-width="0.7"/>
+    <text x="480" y="428" text-anchor="middle" font-size="9">LEFT (SOUTH) SIDE SETBACK 3'-0" — RUNS FULL DEPTH</text>
+
+    <!-- Building width (right side vertical) -->
+    <line x1="710" y1="110" x2="710" y2="370" stroke-width="0.7" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <line x1="704" y1="110" x2="716" y2="110" stroke-width="0.7"/>
+    <line x1="704" y1="370" x2="716" y2="370" stroke-width="0.7"/>
+    <text x="725" y="245" text-anchor="middle" transform="rotate(-90,725,245)" font-weight="bold">BUILT-UP WIDTH 26'-0"</text>
+
+    <!-- Wall thickness callouts -->
+    <text x="272" y="105" font-size="7" fill="#333">EXT. WALL 9"</text>
+    <line x1="392" y1="243" x2="410" y2="220" stroke-width="0.5"/>
+    <text x="412" y="218" font-size="7" fill="#333">INT. WALL 4.5"</text>
+  </g>
+
+  <!-- ============ NORTH ARROW ============ -->
+  <g transform="translate(910,120)">
+    <circle cx="0" cy="0" r="30" fill="#ffffff" stroke="#111" stroke-width="1.2"/>
+    <line x1="0" y1="18" x2="0" y2="-20" stroke="#111" stroke-width="1.6" marker-end="url(#arrowN)"/>
+    <text x="0" y="-24" text-anchor="middle" font-size="12" font-weight="bold">N</text>
+    <text x="0" y="42" text-anchor="middle" font-size="8" fill="#333">NORTH ARROW</text>
+  </g>
+  <text x="910" y="70" text-anchor="middle" font-size="9" fill="#333">FRONT = WEST</text>
+  <text x="910" y="82" text-anchor="middle" font-size="9" fill="#333">(LEFT OF SHEET)</text>
+
+  <!-- ============ COLOR LEGEND ============ -->
+  <g font-size="8" fill="#333">
+    <text x="800" y="150" font-weight="bold" font-size="9.5">LEGEND</text>
+    <rect x="800" y="160" width="14" height="10" fill="#fbf7ee" stroke="#999" stroke-width="0.5"/><text x="820" y="169">Living</text>
+    <rect x="800" y="176" width="14" height="10" fill="#fbe9dc" stroke="#999" stroke-width="0.5"/><text x="820" y="185">Bedrooms</text>
+    <rect x="800" y="192" width="14" height="10" fill="#fdf3d8" stroke="#999" stroke-width="0.5"/><text x="820" y="201">Kitchen</text>
+    <rect x="800" y="208" width="14" height="10" fill="#e7f3fb" stroke="#999" stroke-width="0.5"/><text x="820" y="217">Toilets</text>
+    <rect x="800" y="224" width="14" height="10" fill="#ececec" stroke="#999" stroke-width="0.5"/><text x="820" y="233">Utility</text>
+    <rect x="800" y="240" width="14" height="10" fill="#e9e9e9" stroke="#999" stroke-width="0.5"/><text x="820" y="249">Car Parking</text>
+    <rect x="800" y="256" width="14" height="10" fill="#eef7ee" stroke="#999" stroke-width="0.5"/><text x="820" y="265">Open/Setback</text>
+    <rect x="800" y="272" width="14" height="10" fill="#f3ecff" stroke="#999" stroke-width="0.5"/><text x="820" y="281">Staircase</text>
+  </g>
+
+  <!-- ============ TITLE BLOCK ============ -->
+  <g>
+    <rect x="30" y="470" width="940" height="150" fill="#ffffff" stroke="#111" stroke-width="1.4"/>
+    <line x1="30" y1="500" x2="970" y2="500" stroke="#111" stroke-width="1"/>
+    <text x="500" y="492" text-anchor="middle" font-size="15" font-weight="bold" letter-spacing="1">WEST-FACING RESIDENTIAL HOUSE — GROUND FLOOR PLAN</text>
+
+    <line x1="270" y1="500" x2="270" y2="620" stroke="#111" stroke-width="0.8"/>
+    <line x1="560" y1="500" x2="560" y2="620" stroke="#111" stroke-width="0.8"/>
+    <line x1="760" y1="500" x2="760" y2="620" stroke="#111" stroke-width="0.8"/>
+
+    <text x="50" y="520" font-size="10" font-weight="bold">PROJECT:</text>
+    <text x="50" y="534" font-size="9.5">WEST-FACING RESIDENTIAL HOUSE</text>
+    <text x="50" y="550" font-size="10" font-weight="bold">PLOT:</text>
+    <text x="50" y="564" font-size="9.5">30'-0" x 60'-0"</text>
+    <text x="50" y="580" font-size="10" font-weight="bold">BUILT-UP (APPROX.):</text>
+    <text x="50" y="594" font-size="9.5">26'-0" x 42'-0"</text>
+    <text x="50" y="610" font-size="9.5">EXT. WALL 9" / INT. WALL 4.5"</text>
+
+    <text x="290" y="520" font-size="10" font-weight="bold">DRAWING:</text>
+    <text x="290" y="534" font-size="9.5">GROUND FLOOR PLAN</text>
+    <text x="290" y="550" font-size="10" font-weight="bold">SCALE:</text>
+    <text x="290" y="564" font-size="9.5">NOT TO SCALE / CONCEPTUAL</text>
+    <text x="290" y="580" font-size="9.5">(SCHEMATIC: 1 FT = 10 PX)</text>
+    <text x="290" y="596" font-size="9.5">ORIENTATION: FRONT DOOR FACES WEST</text>
+    <text x="290" y="610" font-size="9.5">NORTH = TOP OF SHEET</text>
+
+    <text x="580" y="520" font-size="10" font-weight="bold">ROOM SCHEDULE:</text>
+    <text x="580" y="534" font-size="8.5">Living Hall 13'x15' | Bedroom1 10'x12'</text>
+    <text x="580" y="546" font-size="8.5">Master Bed 12'x14' | Att.Toilet 5'x8'</text>
+    <text x="580" y="558" font-size="8.5">Kitchen 10'x11' | Utility 5'x8'</text>
+    <text x="580" y="570" font-size="8.5">Common Toilet 5'x7' | Parking 10'x18'</text>
+    <text x="580" y="582" font-size="8.5">Stair width 3'-6" | Landing 4'x6'</text>
+    <text x="580" y="596" font-size="8.5">Doors: Main 4' | Bed 3' | Toilet 2'-6"</text>
+    <text x="580" y="608" font-size="8.5">Kitchen 3' | Stair entry 3'</text>
+
+    <text x="780" y="520" font-size="10" font-weight="bold">NOTES:</text>
+    <text x="780" y="534" font-size="8" width="180">Conceptual drawing for</text>
+    <text x="780" y="546" font-size="8">planning discussion only.</text>
+    <text x="780" y="558" font-size="8">Verify all dims on site &amp;</text>
+    <text x="780" y="570" font-size="8">with structural consultant</text>
+    <text x="780" y="582" font-size="8">before construction.</text>
+    <text x="780" y="600" font-size="8" font-weight="bold">REV: A   DATE: —</text>
+  </g>
+</svg>
